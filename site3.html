@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geliştirici Portfolyosu</title>
+    
+    <style>
+        /* Tüm sayfanın arka planı ve yazı tipi */
+        body { 
+            background-color: #1e1e24; /* Koyu gri/siyah arka plan */
+            color: #f5f5f5; /* Açık gri yazılar göz yormaz */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Başlık renkleri (Neon Turkuaz) */
+        h1, h2 { 
+            color: #00ffcc; 
+        }
+
+        /* İçeriği ortalayan ana kutu */
+        .container { 
+            max-width: 800px; 
+            margin: auto; 
+        }
+
+        /* Yuvarlak ve kenarlıklı profil fotoğrafı ayarları */
+        .profile-img { 
+            width: 180px; 
+            height: 180px; 
+            border-radius: 50%; /* Resmi tam yuvarlak yapar */
+            border: 4px solid #00ffcc; /* Etrafına neon çerçeve */
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 20px auto; /* Resmi ortalar */
+        }
+
+        /* Bölümleri ayıran şık kutular (Kart tasarımı) */
+        .card { 
+            background: #2b2b36; /* Sayfadan bir tık daha açık gri kutu */
+            padding: 25px; 
+            border-radius: 12px; /* Köşeleri oval yapar */
+            margin-bottom: 25px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5); /* Hafif gölge */
+            border-left: 5px solid #ff007f; /* Sol tarafa neon pembe çizgi */
+        }
+
+        /* Listelerin (Madde işaretlerinin) tasarımı */
+        ul { 
+            list-style-type: square; /* Nokta yerine kare şekli */
+            color: #d1d1d1; 
+            font-size: 1.1rem;
+        }
+        
+        li { 
+            margin-bottom: 10px; 
+        }
+
+        /* Link (A) etiketinin tasarımı */
+        a { 
+            color: #00ffcc; 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        
+        a:hover { 
+            color: #ff007f; /* Fareyle üstüne gelince pembe olur */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header style="text-align: center; margin-bottom: 40px;">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&q=80" alt="Kodlama Görseli" class="profile-img">
+            <h1>Geliştirici Günlüğüm</h1>
+            <p style="color: #ff007f; font-size: 1.2rem;">Bilgisayar Mühendisliği Öğrencisi</p>
+        </header>
+
+        <div class="card">
+            <h2>Hakkımda</h2>
+            <p>Selam! ben Çağrı Günel 20 yaşındayım  Bilgisayar mühendisliği okuyorum. Yazılımın esnek dünyasıyla donanımın katı kurallarını birleştirmeyi seviyorum. Kod yazarken hem işin arka planındaki SQL veritabanlarıyla uğraşıyor hem de devre analizi gibi donanım temellerine iniyorum.</p>
+        </div>
+
+        <div class="card">
+            <h2>Odak Alanlarım & Yetenekler</h2>
+            <ul>
+                <li>Java ile Nesne Yönelimli Programlama (OOP) ve SOLID Prensipleri</li>
+                <li>Veri Yapıları (Ağaçlar, Bağlı Listeler) ve Algoritmalar</li>
+                <li>Mantık Devreleri ve Dijital Tasarım Süreçleri</li>
+                <li>Veritabanı Yönetimi ve Gelişmiş SQL Sorguları</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Çalışma Ortamım</h2>
+            <p>Kodlarımı yazarken ve projelerimi derlerken kullandığım donanımlar:</p>
+            <ul>
+                <li>Monster Abra A7 (RTX 3050 Ti)</li>
+                <li>AULA F75 Mekanik Klavye (Seiya Switch - Uzun kod seanslarında sesi ve hissiyatı harika)</li>
+            </ul>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px;">
+    <p>Projelerimi ve yazdığım kodları incelemek için <a href="https://github.com/Pjialic" target="_blank">GitHub profilime</a> göz atabilirsin.</p>
+</div>
+        </div>
+    </div>
+
+</body>
+</html>
